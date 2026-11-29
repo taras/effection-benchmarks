@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 5,
+  "metadata": {
+    "releaseTag": "4.1.0-alpha.5",
+    "runtime": "deno",
+    "runtimeMajorVersion": 2,
+    "timestamp": "2026-11-29T04:58:42.477Z",
+    "runner": {
+      "os": "linux",
+      "arch": "x86_64"
+    },
+    "scenario": "rxjs.recursion",
+    "benchmarkParams": {
+      "repeat": 10,
+      "warmup": 10,
+      "depth": 100
+    },
+    "source": "npm"
+  },
+  "results": [
+    {
+      "name": "rxjs",
+      "samples": [
+        0.35757200000000466,
+        0.30039500000000885,
+        0.275227000000001,
+        0.2911720000000173,
+        0.3239910000000066,
+        0.20966799999999353,
+        0.2202039999999954,
+        0.28314900000000875,
+        0.2752570000000105,
+        0.2737040000000093
+      ],
+      "memorySamples": [
+        {
+          "rssBefore": 125890560,
+          "rssAfter": 125894656,
+          "rssDelta": 4096,
+          "heapUsedBefore": 36603696,
+          "heapUsedAfter": 36873168,
+          "heapUsedDelta": 269472,
+          "heapUsedAfterGc": 32857928,
+          "heapUsedPeak": 36873168,
+          "rssPeak": 125894656
+        },
+        {
+          "rssBefore": 126562304,
+          "rssAfter": 126566400,
+          "rssDelta": 4096,
+          "heapUsedBefore": 32871000,
+          "heapUsedAfter": 33146584,
+          "heapUsedDelta": 275584,
+          "heapUsedAfterGc": 32848168,
+          "heapUsedPeak": 33146584,
+          "rssPeak": 126566400
+        },
+        {
+          "rssBefore": 126607360,
+          "rssAfter": 126615552,
+          "rssDelta": 8192,
+          "heapUsedBefore": 32852400,
+          "heapUsedAfter": 33126872,
+          "heapUsedDelta": 274472,
+          "heapUsedAfterGc": 32848952,
+          "heapUsedPeak": 33126872,
+          "rssPeak": 126615552
+        },
+        {
+          "rssBefore": 126615552,
+          "rssAfter": 126615552,
+          "rssDelta": 0,
+          "heapUsedBefore": 32852392,
+          "heapUsedAfter": 33126808,
+          "heapUsedDelta": 274416,
+          "heapUsedAfterGc": 32861024,
+          "heapUsedPeak": 33126808,
+          "rssPeak": 126615552
+        },
+        {
+          "rssBefore": 126619648,
+          "rssAfter": 126623744,
+          "rssDelta": 4096,
+          "heapUsedBefore": 32864464,
+          "heapUsedAfter": 33138344,
+          "heapUsedDelta": 273880,
+          "heapUsedAfterGc": 32851648,
+          "heapUsedPeak": 33138344,
+          "rssPeak": 126623744
+        },
+        {
+          "rssBefore": 126623744,
+          "rssAfter": 126623744,
+          "rssDelta": 0,
+          "heapUsedBefore": 32855088,
+          "heapUsedAfter": 33130576,
+          "heapUsedDelta": 275488,
+          "heapUsedAfterGc": 32851856,
+          "heapUsedPeak": 33130576,
+          "rssPeak": 126623744
+        },
+        {
+          "rssBefore": 126623744,
+          "rssAfter": 126623744,
+          "rssDelta": 0,
+          "heapUsedBefore": 32855296,
+          "heapUsedAfter": 33130664,
+          "heapUsedDelta": 275368,
+          "heapUsedAfterGc": 32852064,
+          "heapUsedPeak": 33130664,
+          "rssPeak": 126623744
+        },
+        {
+          "rssBefore": 126623744,
+          "rssAfter": 126623744,
+          "rssDelta": 0,
+          "heapUsedBefore": 32855504,
+          "heapUsedAfter": 33130872,
+          "heapUsedDelta": 275368,
+          "heapUsedAfterGc": 32859288,
+          "heapUsedPeak": 33130872,
+          "rssPeak": 126623744
+        },
+        {
+          "rssBefore": 126631936,
+          "rssAfter": 126631936,
+          "rssDelta": 0,
+          "heapUsedBefore": 32862816,
+          "heapUsedAfter": 33138512,
+          "heapUsedDelta": 275696,
+          "heapUsedAfterGc": 32859624,
+          "heapUsedPeak": 33138512,
+          "rssPeak": 126631936
+        },
+        {
+          "rssBefore": 126631936,
+          "rssAfter": 126631936,
+          "rssDelta": 0,
+          "heapUsedBefore": 32863152,
+          "heapUsedAfter": 33138520,
+          "heapUsedDelta": 275368,
+          "heapUsedAfterGc": 32859952,
+          "heapUsedPeak": 33138520,
+          "rssPeak": 126631936
+        }
+      ]
+    }
+  ]
+}
